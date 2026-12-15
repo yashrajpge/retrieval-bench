@@ -1,0 +1,4 @@
+node_modules/
+dist/
+*.tsbuildinfo
+dev-v2.0.json
