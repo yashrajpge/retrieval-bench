@@ -1,0 +1,22 @@
+{
+  "name": "retrieval-bench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "BM25 passage retrieval with an evaluation harness in TypeScript: recall@k, MRR and nDCG over a SQuAD subset",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "eval": "node dist/cli.js --data data/squad-mini.json --k 5",
+    "serve": "node dist/server.js --data data/squad-mini.json --port 8080",
+    "subset": "node bin/make-subset.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
